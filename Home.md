@@ -17,4 +17,4 @@ Entrega 2
 
 [Video sustentación primera entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EXAHMBW3MFtHplXUF2FbqGMBdFRGy9DpBKT-oWDI9KybEg?e=Pnr1Gr)
 
-[Resultados escenario de pruebas - HTML]()
+[Resultados escenario de pruebas - HTML](https://github.com/alejofig/cloud_compressor/tree/gcp/resultados)
