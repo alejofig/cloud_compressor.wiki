@@ -23,7 +23,7 @@ Entrega 3
 
 [Proyecto 1 entrega 3 - Arquitectura, conclusiones y  consideraciones.pdf](https://github.com/alejofig/cloud_compressor/files/11415686/Proyecto.1.entrega.3.-.Arquitectura.conclusiones.y.consideraciones.pdf)
 
-[Escenario y Pruebas de Estrés API REST y Batch (1).pdf](https://github.com/alejofig/cloud_compressor/files/11415681/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.1.pdf)
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/alejofig/cloud_compressor/files/11415681/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.1.pdf)
 
 [Video sustentación tercera entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EdfF6ATFCSVGlSGcoFmYITkB6SXG0DHeALMCSc6ttPMjpw?e=ZZfQfL)
 
