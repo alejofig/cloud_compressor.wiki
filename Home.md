@@ -27,5 +27,5 @@ Entrega 3
 
 [Video sustentación tercera entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/EdfF6ATFCSVGlSGcoFmYITkB6SXG0DHeALMCSc6ttPMjpw?e=ZZfQfL)
 
-[Resultados escenario de pruebas - HTML]()
+[Resultados escenario de pruebas - HTML](https://github.com/alejofig/cloud_compressor/tree/bucket_jcra/resultados)
 
