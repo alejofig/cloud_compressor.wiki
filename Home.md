@@ -30,3 +30,16 @@ Entrega 3
 
 [Resultados escenario de pruebas - HTML](https://github.com/alejofig/cloud_compressor/tree/bucket_jcra/resultados)
 
+Entrega 4
+
+[Proyecto 1 entrega 4 - Arquitectura, conclusiones y  consideraciones.pdf](https://github.com/alejofig/cloud_compressor/files/11474172/Proyecto.1.entrega.4.-.Arquitectura.conclusiones.y.consideraciones.pdf)
+
+
+[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/alejofig/cloud_compressor/files/11474158/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+
+
+[Video sustentación tercera entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/b_mejial_uniandes_edu_co/ETge5ziTDh9On5MzkMQMMGcBaa29FCfcfkt8cl5H3O2IOQ?e=ulB8R6)
+
+[Resultados escenario de pruebas - HTML](https://github.com/alejofig/cloud_compressor/blob/pubsub/Resultados%20entrega%204.zip)
+
+
